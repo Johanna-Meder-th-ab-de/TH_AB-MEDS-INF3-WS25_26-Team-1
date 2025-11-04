@@ -1,0 +1,32 @@
+#ifndef TERMIN_H
+#define TERMIN_H
+#include "Team.h"
+#include "Saal.h"
+#include <string>
+using namespace std;
+
+class termin{
+
+private:
+    string datum;
+    string uhrzeit;
+    string patient;      
+    string behandlung;   
+    team team;
+    saal saal;
+
+public:
+    termin(string datum, string uhrzeit, string patient, string behandlung, Team team, Saal saal);
+
+    string getDatum() const;
+    string getUhrzeit() const;
+    string getPatient() const;
+    string getBehandlung() const;
+    Team getTeam() const;
+    Saal getSaal() const;
+
+    void printInfo() const;
+
+};
+
+#endif 

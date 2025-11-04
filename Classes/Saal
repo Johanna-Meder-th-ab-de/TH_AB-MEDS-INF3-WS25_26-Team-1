@@ -1,0 +1,22 @@
+#ifndef SAAL_H
+#define SAAL_H
+#include <string>
+using namespace std;
+
+class saal{
+
+private:
+    int nummer;
+    string bezeichnung;
+
+public:
+    saal(int nummer, string bezeichnung);
+
+    int getNummer() const;
+    string getBezeichnung() const;
+
+    void printInfo() const;
+    
+};
+
+#endif
